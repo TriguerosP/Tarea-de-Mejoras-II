@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871432358803",
+    "project_id": "mejoras-a158f",
+    "storage_bucket": "mejoras-a158f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871432358803:android:fca44a56c6b0d16ac0f666",
+        "android_client_info": {
+          "package_name": "com.example.clase7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_8yWBprn_ADGqNSjZuqz1ABfTo5PkMs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
